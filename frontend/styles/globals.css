@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Montserrat', 'Roboto', sans-serif;
+}
+
+:root {
+  --color-gold: #FFD700;
+  --color-red: #B22234;
+  --color-black: #111111;
+}
+
+.dark body {
+  background: linear-gradient(135deg, #111111 60%, #B22234 100%);
+  color: #FFD700;
+}
